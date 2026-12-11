@@ -5,6 +5,7 @@
 [![Cursor Directory](https://img.shields.io/badge/cursor.directory-costory-black)](https://cursor.directory/plugins/costory)
 [![Costory MCP connector](https://glama.ai/mcp/connectors/io.costory.app-api/costory/badges/score.svg)](https://glama.ai/mcp/connectors/io.costory.app-api/costory)
 [![Costory Finops Mcp Skills on AI Agents Listing](https://aiagentslisting.com/costory-finops-mcp-skills/badge.svg?claim=b4cf4c826fe986336f9907b6e40e0a21)](https://aiagentslisting.com/mcp/costory-finops-mcp-skills)
+[![Suede: llm-cost-allocation grade A](https://suedeai.directory/costory-io/finops-skills/llm-cost-allocation/badge.svg)](https://suedeai.directory/costory-io/finops-skills/llm-cost-allocation/)
 [![License: MIT (open-source skills)](https://img.shields.io/badge/License-MIT-green.svg)](./plugins/finops-skills/LICENSE)
 [![License: Apache-2.0 (MCP skills)](https://img.shields.io/badge/License-Apache--2.0-green.svg)](./LICENSE)
 
