@@ -61,8 +61,15 @@ Set `chartType` on each series (`cost` / `metric` / `usage` / `formula` / `budge
 | `AREA` | Filled trend (e.g. budget vs spend) | `Day` / `Week` / `Month` | Budget queries often default to AREA in the product |
 | `TABLE` | Tabular breakdown / many groups | any | Needs more grid space; also a valid `compare.chartType` |
 | `WATERFALL` | Rare as a series `chartType` | — | Prefer enabling comparison via widget `compare` (default comparison render is WATERFALL) |
+| `GAUGE` | One value against a max (budget consumption, quota, target) | forced to `Period` | Set on **every** visible query (hide formula inputs with `visible: false`); `compare` is dropped. Forecast on `CURRENT_*` presets. **Always set `displayOptions.gauge.value` and `max`** (see below) |
 
 **Donut (composition for one period):** there is no separate `DONUT` enum. Use `chartType: "BAR"` + widget `aggBy: "Period"` (and a `groupBy`). That is the product donut.
+
+**Gauge: always set `displayOptions.gauge.value` and `max`** (`max: { kind: "query", query: "<budget query>" }` or `{ kind: "fixed", value }`). The no-config budget default only works when the cost is the budget's related cost (same metric, `groupBy` = budget dimension, no extra filter, same `rollingAggregation`); otherwise the gauge renders empty.
+
+**Pivot: a `TABLE` with a `groupBy` and 2+ series (e.g. cost vs budget by line) needs `displayOptions.pivot: { rows: ["groupBy"], columns: ["query"] }`.** Set `groupBy` on the cost and the budget queries (budget queries never inherit it).
+
+Full payloads and verify steps: `get_skill` with `skillId: "plugins/costory/skills/dashboards/references/gauge-and-pivot-widgets.md"`.
 
 ### Time series vs period comparison
 
