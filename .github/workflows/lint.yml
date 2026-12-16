@@ -139,3 +139,10 @@ jobs:
             echo "::error::skills/ should be absent — move into plugins/costory/skills/"
             exit 1
           fi
+
+      - name: Antigravity skills match plugins/costory/skills
+        run: |
+          bash scripts/sync-antigravity-skills.sh --check || {
+            echo "::error::run scripts/sync-antigravity-skills.sh"
+            exit 1
+          }
