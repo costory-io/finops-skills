@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.costory/finops",
   "title": "Costory FinOps MCP",
-  "description": "FinOps harness MCP: allocated cloud, data and LLM bills. Build on it or switch. Cloud read-only.",
-  "version": "1.0.6",
-  "websiteUrl": "https://docs.costory.io/features/mcp",
+  "description": "FinOps MCP: cloud and LLM cost context for platform teams. Read-only on your cloud.",
+  "version": "1.0.7",
+  "websiteUrl": "https://www.costory.io",
   "repository": {
     "url": "https://github.com/costory-io/finops-skills",
     "source": "github",
