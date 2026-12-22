@@ -8,6 +8,17 @@
 [![License: MIT (open-source skills)](https://img.shields.io/badge/License-MIT-green.svg)](./plugins/finops-skills/LICENSE)
 [![License: Apache-2.0 (MCP skills)](https://img.shields.io/badge/License-Apache--2.0-green.svg)](./LICENSE)
 
+Cloud and LLM cost context for platform teams.
+
+## Build it yourself, or use Costory?
+
+Start from your use case.
+
+- **One cloud provider, one person reading the report: build it.** Claude Code, a billing export and the open-source skills below get you there. One Costory customer started this way, showback by team on BigQuery, for about €100 a month.
+- **Several providers, many readers, shared resources (Kubernetes, shared databases): building gets expensive.** Two customers ran their own tool on Azure Data Explorer and on Splunk: about €1,100 and €4,100 a month of infrastructure, or €2,400 and €5,400 with engineering time, before moving to Costory.
+
+Figures are indicative and rounded down; engineering time is counted at one engineer, two days a month. Full cases and a three-turn prompt to estimate your own cost of ownership: [Building an in-house FinOps tool in the agent era](https://www.costory.io/blog/in-house-finops-tool-cost?utm_source=github&utm_medium=readme&utm_campaign=build-vs-buy) and [build vs buy](https://www.costory.io/build-vs-buy?utm_source=github&utm_medium=readme&utm_campaign=build-vs-buy).
+
 Agent skills (the open `SKILL.md` format) for Claude Code, Claude.ai, Cursor, Codex, GitHub Copilot and any agent that reads Agent Skills. Two sets live here:
 
 | Set | Folder | Needs | License |
@@ -67,7 +78,7 @@ One person curious about cost? Ask Claude and DIY. A whole org that needs the sa
 
 Moving from another FinOps tool? Costory reads billing exports directly from each provider, read-only, so it runs alongside your current tool for the 30-day trial. Enrichment rules are YAML in git: reviewed in a PR, managed with Terraform. Starter from $300/month, never a % of your bill. See [moving from another tool](https://www.costory.io/switch).
 
-Asked to build one? One engineer with Claude and a billing API gets a useful dashboard, and the open-source skills above help with that. A tool the whole team can trust is a much larger build, then maintenance forever. We built that part. You keep control: YAML, formulas, the API, Terraform, and export to your own warehouse. See [build vs buy](https://www.costory.io/build-vs-buy).
+Asked to build one? See [Build it yourself, or use Costory?](#build-it-yourself-or-use-costory) at the top of this page. You keep control either way: YAML, formulas, the API, Terraform, and export to your own warehouse.
 
 ### What Costory does not do
 

@@ -1,7 +1,7 @@
 {
   "name": "finops-skills",
   "version": "0.1.0",
-  "description": "Open-source FinOps agent skills: cost allocation audit, cloud bill jumps, BigQuery cost audit, LLM API and AI coding spend per team. Runs on your own billing data, read-only. No Costory account needed.",
+  "description": "Open-source FinOps agent skills to build it yourself: cost allocation audit, cloud bill jumps, BigQuery cost audit, LLM API and AI coding spend per team. Runs on your own billing data, read-only. No Costory account needed.",
   "author": {
     "name": "Costory",
     "url": "https://www.costory.io",
