@@ -11,7 +11,7 @@ This plugin connects Antigravity to Costory's hosted FinOps MCP at `https://app-
 ## What you get
 
 - The Costory MCP tools, available after you sign in with your Costory account in the browser.
-- Five skills for common FinOps jobs: `query`, `cost-change-investigation`, `virtual-dimensions`, `recipes`, and `bigquery`.
+- Nine skills for common FinOps jobs (same set as plugins/costory/skills): `query`, `cost-change-investigation`, `virtual-dimensions`, `recipes`, `bigquery`, `dashboards`, `reports`, `scout-explanation`, and `scout-explanation-critique`.
 
 Costory recommends optimizations; your coding agent or your team implements them. It never gets write access to your cloud accounts, never applies automated rightsizing, and never buys Reserved Instances or Savings Plans. Some tools write to your Costory workspace only (alerts, reports, dashboards, events, allocation rules, archives). Preview those first and confirm with your team before applying them. Costory does not promise a savings percentage. Recommendations come with an impact estimate from your own usage. It never charges a percentage of your bill.
 
