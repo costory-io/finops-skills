@@ -1,8 +1,8 @@
 # Installing the Costory FinOps MCP server
 
-FinOps harness MCP for platform teams. Bills normalized in BigQuery and allocated to teams. Build on it, or try it next to your tool. Read-only on cloud. Starter from $300/month, 30-day free trial.
+Cloud and LLM cost context for platform teams. One provider and one reader? Build it with Claude and a billing export. Several providers and teams? Costory allocates every bill. Read-only on your cloud. Starter from $300/month, 30-day free trial.
 
-Moving from another FinOps tool? Try it [next to the tool you have](https://www.costory.io/switch). Asked to build one? [Build on Costory](https://www.costory.io/build-vs-buy), not from scratch.
+Building it yourself? One provider and one reader: use the open-source skills in plugins/finops-skills. Several providers and teams: see [build vs buy](https://www.costory.io/build-vs-buy).
 
 Costory is a hosted remote MCP server. Do not clone, build or run anything from this repository.
 
