@@ -90,7 +90,7 @@ Asked to build one? See [Build it yourself, or use Costory?](#build-it-yourself-
 
 Domain auto-join on every plan; enterprise SSO from Team. See [identity and access](https://docs.costory.io/docs/sso-access-control).
 
-Customers include Pennylane, Alan, Deezer, Delivery Hero and Voodoo.
+Customers include Pennylane, Alan, Deezer and Voodoo.
 
 The skills in [`plugins/costory/`](./plugins/costory/) and the plugin packaging (Claude Code, Codex, Cursor) teach
 an agent how to run FinOps workflows on top of the Costory MCP tools.

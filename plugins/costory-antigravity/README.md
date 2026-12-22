@@ -29,6 +29,6 @@ A Costory workspace with billing data connected. Starter from $300/month, every 
 
 support@costory.io · [Concepts](https://docs.costory.io/get-started/concepts) · [Documentation](https://docs.costory.io/features/mcp) · [Privacy](https://www.costory.io/privacy) · [Terms](https://www.costory.io/terms)
 
-Customers include Pennylane, Alan, Deezer, Delivery Hero and Voodoo.
+Customers include Pennylane, Alan, Deezer and Voodoo.
 
 License: Apache-2.0.
