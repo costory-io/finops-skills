@@ -16,7 +16,7 @@ Cloud and LLM cost context for platform teams.
 Start from your use case.
 
 - **One cloud provider, one person reading the report: build it.** Claude Code, a billing export and the open-source skills below get you there. One Costory customer started this way, showback by team on BigQuery, for about €100 a month.
-- **Several providers, many readers, shared resources (Kubernetes, shared databases): building gets expensive.** Two customers ran their own tool on Azure Data Explorer and on Splunk: about €1,100 and €4,100 a month of infrastructure, or €2,400 and €5,400 with engineering time, before moving to Costory.
+- **Several providers, many readers, shared resources (Kubernetes, shared databases): building gets expensive.** One customer ran their own tool on Azure Data Explorer: about €1,100 a month of infrastructure, or €2,400 with engineering time, before moving to Costory.
 
 Figures are indicative and rounded down; engineering time is counted at one engineer, two days a month. Full cases and a three-turn prompt to estimate your own cost of ownership: [Building an in-house FinOps tool in the agent era](https://www.costory.io/blog/in-house-finops-tool-cost?utm_source=github&utm_medium=readme&utm_campaign=build-vs-buy) and [build vs buy](https://www.costory.io/build-vs-buy?utm_source=github&utm_medium=readme&utm_campaign=build-vs-buy).
 
