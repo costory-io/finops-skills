@@ -34,6 +34,12 @@ if [[ ! -d "$src" ]]; then
 fi
 
 if [[ "$check" -eq 1 ]]; then
+  # diff follows symlinks, so a link to identical content would pass below.
+  if [[ -d "$dst" ]] && [[ -n "$(find "$dst" -type l -print -quit)" ]]; then
+    echo "plugins/costory-antigravity/skills contains symlinks; it must be a real copy." >&2
+    echo "run scripts/sync-antigravity-skills.sh" >&2
+    exit 1
+  fi
   if [[ ! -d "$dst" ]] || ! diff -rq "$src" "$dst" >/dev/null; then
     echo "plugins/costory-antigravity/skills does not match plugins/costory/skills." >&2
     echo "run scripts/sync-antigravity-skills.sh" >&2

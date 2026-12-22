@@ -10,7 +10,7 @@ A **recipe** is a ready-made design for a common FinOps tracking goal — scope,
 ## How to use this skill
 
 1. Match the user's goal using **Pick a recipe** below (triggers + "not this if").
-2. **Read only that one file** under `plugins/costory/skills/recipes/`.
+2. **Read only that one file.** The cards sit next to this `SKILL.md`. The `plugins/costory/skills/recipes/` paths below are repo paths: if you cannot open the file locally, call `get_skill` with that path as `skillId`.
 3. Run the card's **Tool sequence** through confirm gates — do not fire mutation/delivery tools until confirmed.
 4. Fill `[PLACEHOLDERS]` from discovery + user answers; keep frozen fields as written.
 5. Restate the **Brief**, then hand off the filled skeleton to the named mechanics skill.

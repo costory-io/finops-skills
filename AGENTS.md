@@ -41,10 +41,11 @@ When Costory `get_skill` is wired to this repo, resolve via `skills.json`. Retur
 ## When changing a skill
 
 1. Edit `plugins/costory/skills/<skill>/SKILL.md` (or files under its `references/`). Edit skills only in `plugins/costory/skills`, then run `scripts/sync-antigravity-skills.sh`.
-2. **Bump versions in lockstep.** Three places:
+2. **Bump versions in lockstep.** Four places:
    - `.claude-plugin/marketplace.json` → `metadata.version`
    - `plugins/costory/.claude-plugin/plugin.json` → `version`
    - `skills.json` → `version`
+   - `plugins/costory-antigravity/plugin.json` → `version` (the Antigravity copy ships the same skills)
 
    Semver:
 
@@ -57,7 +58,7 @@ When Costory `get_skill` is wired to this repo, resolve via `skills.json`. Retur
 1. Create `plugins/costory/skills/<new-skill>/SKILL.md` with proper frontmatter (`name:`, `description:`).
 2. Use kebab-case folder names matching frontmatter `name`.
 3. If the skill is exposed via Costory MCP `get_skill`, add an entry to `skills.json` whose record key and `id` equal that same kebab-case name.
-4. Minor version bump in all three version fields (see above).
+4. Minor version bump in all four version fields (see above).
 
 No `skills[]` array to maintain — discovery is automatic for Claude/Codex plugins.
 
