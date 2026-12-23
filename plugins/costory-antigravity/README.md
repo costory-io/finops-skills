@@ -1,6 +1,6 @@
 # Costory FinOps Agent
 
-FinOps harness MCP for platform teams. Bills normalized in BigQuery and allocated to teams. Build on it, or try it next to your tool. Read-only on cloud. Starter from $300/month, 30-day free trial.
+Cloud and LLM cost context for platform teams. One provider and one reader? Build it with Claude and a billing export. Several providers and teams? Costory allocates every bill. Read-only on your cloud. Starter from $300/month, 30-day free trial.
 
 How Costory works, in five ideas: https://docs.costory.io/get-started/concepts
 
